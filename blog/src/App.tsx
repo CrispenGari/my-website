@@ -1,18 +1,14 @@
-import React from "react";
-import { Routes as R, Route, BrowserRouter as Router } from "react-router-dom";
-import Blog from "./Blog";
-import NotFound from "./NotFound";
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import Blog from './Blog';
+import NotFound from './NotFound';
 
-interface Props {}
-const Routes: React.FC<Props> = () => {
+export default function App() {
   return (
-    <Router>
-      <R>
-        <Route path="/" caseSensitive element={<Blog />} />
-        <Route path="*" element={<NotFound />} caseSensitive />
-      </R>
-    </Router>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Blog />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+    </BrowserRouter>
   );
-};
-
-export default Routes;
+}

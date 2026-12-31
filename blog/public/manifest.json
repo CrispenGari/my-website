@@ -1,28 +1,10 @@
 {
   "short_name": "Crispen Gari",
-  "name": "Tinashe Crispen Garidzira | AI Researcher & Software Developer",
-  "description": "AI Researcher focused on mHealth, mAgric, Deep Learning, and Intelligent Systems.",
-  "icons": [
-    {
-      "src": "/me.png",
-      "type": "image/png",
-      "sizes": "192x192"
-    },
-    {
-      "src": "/me.png",
-      "type": "image/png",
-      "sizes": "192x192"
-    },
-    {
-      "src": "/me.png",
-      "type": "image/png",
-      "sizes": "512x512"
-    }
-  ],
+  "name": "Tinashe Crispen Garidzira | AI Researcher & Full-Stack Developer",
+  "description": "Research, projects and open-source software by Crispen Gari.",
+  "icons": [{ "src": "/square-image.jpg", "type": "image/jpeg", "sizes": "1200x1200" }],
   "start_url": "/",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "theme_color": "#000000",
-  "background_color": "#000000",
-  "categories": ["technology", "education", "research", "ai", "software"]
+  "theme_color": "#090d12",
+  "background_color": "#090d12"
 }
